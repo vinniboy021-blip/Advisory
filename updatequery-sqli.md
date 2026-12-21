@@ -6,9 +6,9 @@
 > 
 > **Last Updated:** 25/09/2026
 > 
-> **Severity:** Critical
+> **Severity:** High
 > 
-> **CVSS:** 9.1 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N`
+> **CVSS:** 7.3 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L`
 > 
 > **CWE:** CWE-89: SQL Injection
 > 
