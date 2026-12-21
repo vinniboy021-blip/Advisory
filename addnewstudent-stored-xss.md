@@ -1,11 +1,17 @@
 # Security Advisory — Stored XSS in addnewstudent.php (executes in studentdetails.php)
 
-> **Identifier:** Pending CVE assignment / Internal ID **CC-2026-18**
+> **Identifier:** CVE-2026-116097
+> 
 > **Publication Date:** 02/08/2026
+> 
 > **Last Updated:** 02/08/2026
+> 
 > **Severity:** Medium
+> 
 > **CVSS:** 6.1 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N`
+> 
 > **CWE:** CWE-79: Cross-site Scripting
+> 
 > **Status:** Unpatched
 
 ---
