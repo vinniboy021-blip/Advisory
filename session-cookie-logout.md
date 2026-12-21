@@ -1,20 +1,37 @@
-# CloudClassroom-PHP-Project 1.0 — Session cookie without security flags + improper logout
+# Security Advisory — Session cookie without security flags + improper logout
 
-| Field | Value |
-|-------|-------|
-| **Internal ID** | CC-2026-24 |
-| **Product** | CloudClassroom-PHP-Project 1.0 |
-| **Vendor** | Vishal Mathur (`mathurvishal`) |
-| **File(s)** | `(global session configuration)`, `logoutadmin.php`, `logoutfaculty.php`, `logoutstudent.php` |
-| **Class** | Session Management Weaknesses |
-| **CWE** | CWE-1004: Sensitive Cookie Without HttpOnly, CWE-1275: Sensitive Cookie with Improper SameSite, CWE-614: Sensitive Cookie Without Secure, CWE-613: Insufficient Session Expiration |
-| **OWASP** | A07:2021 – Identification and Authentication Failures |
-| **Method / Parameter(s)** | GET/POST — `PHPSESSID (cookie)` |
-| **Authentication** | None |
-| **User Interaction** | Required (chaining with XSS/CSRF) |
-| **CVSS v3.1** | **5.4 (Medium)** — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N` |
-| **EPSS** | N/A — low estimate. |
-| **Public Status** | Novel |
+> **Identifier:** CVE-2026-120340
+> 
+> **Publication Date:** 02/08/2026
+> 
+> **Last Updated:** 02/08/2026
+> 
+> **Severity:** Critical
+> 
+> **CVSS v3.1** | **5.4 (Medium)** — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N` |
+> 
+> **CWE** | CWE-1004: Sensitive Cookie Without HttpOnly, CWE-1275: Sensitive Cookie with Improper SameSite, CWE-614: Sensitive Cookie Without Secure, CWE-613: Insufficient Session Expiration |
+> 
+> **Status:** Unpatched
+> 
+> **Product** | CloudClassroom-PHP-Project 1.0
+> 
+> **Vendor** | Vishal Mathur (`mathurvishal`)
+> 
+> **File(s)** | `(global session configuration)`, `logoutadmin.php`, `logoutfaculty.php`, `logoutstudent.php`
+> 
+> **Class** | Session Management Weaknesses
+> 
+> **Method / Parameter(s)** | GET/POST — `PHPSESSID (cookie)`
+> 
+> **Authentication** | None
+> 
+> **User Interaction** | Required (chaining with XSS/CSRF)
+> 
+> **EPSS** | N/A — low estimate.
+> 
+> **Public Status** | Novel
+> 
 
 ---
 
