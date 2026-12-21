@@ -2,15 +2,17 @@
 
 > **Identifier:** CVE-2026-120339
 > 
-> **Publication Date:** 02/11/2026
+> **Publication Date:** Nov 02, 2026
 > 
-> **Last Updated:** 02/11/2026
+> **Last Updated:** Nov 02, 2026
+>  
+> **CVSS v3.1** | **4.3 (Medium)** — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N`
 > 
-> **Severity:** Critical
-> 
-> **CVSS v3.1** | **6.1 (Medium)** — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N`
-> 
-> **CWE:** CWE-79: Cross-site Scripting
+> **CWE:**
+>
+> - CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
+>   
+> - CWE-94: Improper Control of Generation of Code ('Code Injection') 
 > 
 > **Status:** Unpatched
 > 
