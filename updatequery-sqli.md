@@ -1,11 +1,17 @@
 # Security Advisory — SQL Injection in updatequery.php (parameter gid)
 
-> **Identifier:** Pending CVE assignment / Internal ID **CC-2026-08**
+> **Identifier:** CVE-2026-97883
+> 
 > **Publication Date:** 02/08/2026
+> 
 > **Last Updated:** 25/09/2026
+> 
 > **Severity:** Critical
+> 
 > **CVSS:** 9.1 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N`
+> 
 > **CWE:** CWE-89: SQL Injection
+> 
 > **Status:** Unpatched
 
 ---
