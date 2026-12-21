@@ -2,17 +2,21 @@
 
 > **Identifier:** CVE-2026-97883
 > 
-> **Publication Date:** 02/08/2026
+> **Publication Date:**  Sep 25, 2026
 > 
-> **Last Updated:** 25/09/2026
+> **Last Updated:**  Sep 28, 2026
 > 
 > **Severity:** High
 > 
 > **CVSS:** 7.3 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L`
 > 
-> **CWE:** CWE-89: SQL Injection
+> **CWE:**
 > 
-> **Status:** Unpatched
+> - CWE-74: Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') 
+>
+> - CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') 
+>
+>  **Status:** Unpatched
 
 ---
 
