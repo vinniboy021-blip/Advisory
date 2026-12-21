@@ -2,15 +2,19 @@
 
 > **Identifier:** CVE-2026-100873
 > 
-> **Publication Date:** 02/08/2026
+> **Publication Date:** Sep 27, 2026
 > 
-> **Last Updated:** 02/08/2026
+> **Last Updated:** Sep 27, 2026
 > 
-> **Severity:** High
+> **Severity:** Medium
 > 
-> **CVSS:** 8.1 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H`
+> **CVSS:** 4.3 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N/E:P/RL:X/RC:C`
 > 
-> **CWE:** CWE-352: Cross-Site Request Forgery
+> **CWE:**
+>
+> - CWE-352: Cross-Site Request Forgery
+>   
+> - CWE-862: Missing Authorization
 > 
 > **Status:** Unpatched
 
