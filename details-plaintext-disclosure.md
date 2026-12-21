@@ -1,11 +1,17 @@
 # Security Advisory — Unauthenticated exposure of PII and plaintext passwords
 
-> **Identifier:** Pending CVE assignment / Internal ID **CC-2026-21**
+> **Identifier:** CVE-2026-120341
+> 
 > **Publication Date:** 02/08/2026
+> 
 > **Last Updated:** 02/08/2026
+>
 > **Severity:** High
+> 
 > **CVSS:** 7.5 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N`
+> 
 > **CWE:** CWE-200: Exposure of Sensitive Information, CWE-522: Insufficiently Protected Credentials, CWE-256: Plaintext Storage of a Password
+> 
 > **Status:** Unpatched
 
 ---
