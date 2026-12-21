@@ -2,15 +2,14 @@
 
 > **Identifier:** CVE-2026-120340
 > 
-> **Publication Date:** 02/08/2026
+> **Publication Date:** Nov 02, 2026
 > 
-> **Last Updated:** 02/08/2026
+> **Last Updated:** Nov 02, 2026
+>  
+> **CVSS v3.1** | **3.7 (Low)** — `CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N`
 > 
-> **Severity:** Critical
-> 
-> **CVSS v3.1** | **5.4 (Medium)** — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N` |
-> 
-> **CWE** | CWE-1004: Sensitive Cookie Without HttpOnly, CWE-1275: Sensitive Cookie with Improper SameSite, CWE-614: Sensitive Cookie Without Secure, CWE-613: Insufficient Session Expiration |
+> **CWE:**
+> - CWE-613: Insufficient Session Expiration |
 > 
 > **Status:** Unpatched
 > 
