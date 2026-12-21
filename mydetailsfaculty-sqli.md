@@ -2,16 +2,20 @@
 
 > **Identifier:** CVE-2026-100315
 > 
-> **Publication Date:** 02/08/2026
+> **Publication Date:**  Sep 26, 2026
 > 
-> **Last Updated:** 02/08/2026
+> **Last Updated:**   Sep 29, 2026
 > 
-> **Severity:** Critical
+> **Severity:** High
+>  
+> **CVSS:** 7.3 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L`
 > 
-> **CVSS:** 9.1 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N`
-> 
-> **CWE:** CWE-89: SQL Injection
-> 
+> **CWE:**
+>
+> - CWE-74: Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') 
+>
+> - CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')
+>
 > **Status:** Unpatched
 
 ---
