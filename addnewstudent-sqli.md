@@ -1,11 +1,17 @@
 # Security Advisory — SQL Injection (INSERT) in addnewstudent.php
 
-> **Identifier:** Pending CVE assignment / Internal ID **CC-2026-17**
+> **Identifier:** CVE-2026-100874
+> 
 > **Publication Date:** 02/08/2026
+> 
 > **Last Updated:** 02/08/2026
+> 
 > **Severity:** Critical
+> 
 > **CVSS:** 9.1 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N`
+> 
 > **CWE:** CWE-89: SQL Injection
+> 
 > **Status:** Unpatched
 
 ---
