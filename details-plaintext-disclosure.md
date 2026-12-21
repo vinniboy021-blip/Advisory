@@ -2,15 +2,18 @@
 
 > **Identifier:** CVE-2026-120341
 > 
-> **Publication Date:** 02/08/2026
+> **Publication Date:** Nov 02, 2026
 > 
-> **Last Updated:** 02/08/2026
+> **Last Updated:** Nov 05, 2026
 >
 > **Severity:** High
 > 
-> **CVSS:** 7.5 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N`
+> **CVSS:** 7.3 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L`
 > 
-> **CWE:** CWE-200: Exposure of Sensitive Information, CWE-522: Insufficiently Protected Credentials, CWE-256: Plaintext Storage of a Password
+> **CWE:**
+> - CWE-698: Execution After Redirect (EAR)
+>
+> - CWE-705: Incorrect Control Flow Scoping
 > 
 > **Status:** Unpatched
 
