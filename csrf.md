@@ -1,11 +1,17 @@
 # Security Advisory — Cross-Site Request Forgery (CSRF) throughout the application
 
-> **Identifier:** Pending CVE assignment / Internal ID **CC-2026-23**
+> **Identifier:** CVE-2026-100873
+> 
 > **Publication Date:** 02/08/2026
+> 
 > **Last Updated:** 02/08/2026
+> 
 > **Severity:** High
+> 
 > **CVSS:** 8.1 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H`
+> 
 > **CWE:** CWE-352: Cross-Site Request Forgery
+> 
 > **Status:** Unpatched
 
 ---
