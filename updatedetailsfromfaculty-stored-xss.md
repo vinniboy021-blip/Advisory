@@ -1,20 +1,39 @@
-# CloudClassroom-PHP-Project 1.0 — Stored XSS in updatedetailsfromstudent.php
-| Field | Value |
-|-------|-------|
-| **Internal ID** | CC-2026-34 |
-| **Product** | CloudClassroom-PHP-Project 1.0 |
-| **Vendor** | Vishal Mathur (`mathurvishal`) |
-| **File(s)** | `updatedetailsfromstudent.php` |
-| **Class** | Stored / Persistent Cross-Site Scripting |
-| **CWE** | CWE-79: Cross-site Scripting |
-| **OWASP** | A03:2021 – Injection |
-| **Method / Parameter(s)** | POST — `fname`, `lname`, `faname`, `addrs`, `gender`, `course`, `phno`, `email`, `pass` |
-| **Authentication** | None to inject (via item 00) |
-| **User Interaction** | Required (victim opens page that renders the data) |
-| **CVSS v3.1** | **6.1 (Medium)** — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N` |
-| **EPSS** | N/A (no CVE) — low estimate. |
-| **Public Status** | Novel |
+# Security Advisory — Stored XSS in updatedetailsfromstudent.php
 
+> **Identifier:** CVE-2026-120339
+> 
+> **Publication Date:** 02/11/2026
+> 
+> **Last Updated:** 02/11/2026
+> 
+> **Severity:** Critical
+> 
+> **CVSS v3.1** | **6.1 (Medium)** — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N`
+> 
+> **CWE:** CWE-79: Cross-site Scripting
+> 
+> **Status:** Unpatched
+> 
+> **Product** | CloudClassroom-PHP-Project 1.0
+> 
+> **Vendor** | Vishal Mathur (`mathurvishal`)
+> 
+> **File(s)** | `(global session configuration)`, `logoutadmin.php`, `logoutfaculty.php`, `logoutstudent.php`
+> 
+> **Class** | Stored / Persistent Cross-Site Scripting
+> 
+> **Method / Parameter(s)** | POST — `fname`, `lname`, `faname`, `addrs`, `gender`, `course`, `phno`, `email`, `pass``
+> 
+> **Authentication** | None to inject (via item 00)
+> 
+> **User Interaction** | Required (victim opens page that renders the data)
+> 
+> **EPSS** | N/A — low estimate.
+> 
+> **Public Status** | Novel
+> 
+
+---
 ---
 
 ## 1. Executive Summary
