@@ -1,11 +1,17 @@
 # Security Advisory: Stored Cross-Site Scripting via Product Name (Public Storefront)
 
-> **Identifier:** Pending CVE assignment
-> **Publication Date:** 16/11/2026
-> **Last Updated:** 16/11/2026
+> **Identifier:** CVE-2026-133248
+> 
+> **Publication Date:** Nov 19, 2026
+> 
+> **Last Updated:** Nov 19, 2026
+> 
 > **Severity:** Medium
-> **CVSS:** 5.4 — `CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N`
+> 
+> **CVSS:** 4.8 — `CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N`
+> 
 > **CWE:** CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') — Stored
+> 
 > **Status:** Unpatched
 
 ---
