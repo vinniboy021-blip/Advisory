@@ -1,6 +1,6 @@
 # Security Advisory: Stored Cross-Site Scripting in admin/cross_sell_groups.php — Group Name Field
 
-> **Identifier:** Pending CVE assignment
+> **Identifier:** CVE-2026-132123
 > 
 > **Publication Date:** Nov 18, 2026
 > 
