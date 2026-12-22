@@ -1,12 +1,16 @@
 # Security Advisory: Path Traversal + Symlink Creation in _installer/autoupdate.php
 
-> **Identifier:** Pending CVE assignment
-> **Publication Date:** 16/11/2026
-> **Last Updated:** 16/11/2026
+> **Identifier:** CVE-2026-149031
+> 
+> **Publication Date:** Dec 09, 2026
+> 
+> **Last Updated:** Dec 11, 2026
+> 
 > **Severity:** Medium
-> **CVSS:** 5.5 — `CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:L/A:N`
-> **CWE:** CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') / CWE-61: UNIX Symbolic Link (Symlink) Following
-> **Status:** Unpatched
+> 
+> **CVSS:** 4.9 — `CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N`
+> 
+> **CWE:** CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')
 
 ---
 
@@ -102,7 +106,6 @@ The symlink approach means the file is served by Apache directly (bypassing PHP 
 ### CWE
 
 - CWE-22: Improper Limitation of a Pathname to a Restricted Directory
-- CWE-61: UNIX Symbolic Link (Symlink) Following
 
 ### CAPEC
 
@@ -294,7 +297,6 @@ ls -la /var/www/html/pub/ | grep "\->"
 ## 16. References
 
 - CWE-22: https://cwe.mitre.org/data/definitions/22.html
-- CWE-61: https://cwe.mitre.org/data/definitions/61.html
 - CAPEC-139: https://capec.mitre.org/data/definitions/139.html
 - CVSS calculator: https://www.first.org/cvss/calculator/3.1
 
