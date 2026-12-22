@@ -1,11 +1,17 @@
 # Security Advisory: Local File Inclusion leading to Remote Code Execution in shop_content.php
 
 > **Identifier:** CVE-2026-133246
+> 
 > **Publication Date:** Nov 19, 2026
+> 
 > **Last Updated:** Dec 04, 2026
+> 
 > **Severity:** High
+> 
 > **CVSS:** 7.2 — `CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H`
+> 
 > **CWE:** CWE-98: Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion')
+> 
 > **Status:** Unpatched
 
 ---
