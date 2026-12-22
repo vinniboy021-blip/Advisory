@@ -1,11 +1,17 @@
 # Security Advisory: Stored Cross-Site Scripting in admin/orders_status.php — Order Status Name Field (3× reflection)
 
-> **Identifier:** CVE-2026-132124 
+> **Identifier:** CVE-2026-132124
+> 
 > **Publication Date:** Nov 18, 2026
+> 
 > **Last Updated:** Dec 08, 2026
+> 
 > **Severity:** Medium
+> 
 > **CVSS:** 4.8 — `CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N`
+> 
 > **CWE:** CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') — Stored
+> 
 > **Status:** Unpatched
 
 ---
