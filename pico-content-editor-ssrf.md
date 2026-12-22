@@ -1,6 +1,6 @@
 # Security Advisory: Stored SSRF via Untrusted ContentToolsUrl in PicoContentEditor
 
-> **Identifier:** Pending CVE assignment
+> **Identifier:** CVE-2026-136949
 > 
 > **Publication Date:** Nov 25, 2026
 > 
