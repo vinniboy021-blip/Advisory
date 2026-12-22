@@ -1,11 +1,16 @@
 # Security Advisory: Cross-Site Request Forgery (CSRF) in PicoContentEditor Save/Upload Endpoints
 
-> **Identifier:** Pending CVE assignment
-> **Publication Date:** 11/10/2026
-> **Last Updated:** 11/10/2026
+> **Identifier:** CVE-2026-122144
+> **Publication Date:** Nov 04, 2026
+> **Last Updated:** Nov 05, 2026
 > **Severity:** Medium
-> **CVSS:** 5.4 · `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N`
-> **CWE:** CWE-352: Cross-Site Request Forgery (CSRF)
+> **CVSS:** 4.3 · `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N`
+> **CWE:**
+> 
+> - CWE-352 	Cross-Site Request Forgery (CSRF)
+>   
+> - CWE-862 	Missing Authorization 
+> 
 > **Status:** Unpatched
 
 ---
@@ -303,6 +308,7 @@ The vulnerability was identified and reported by:
 ## 16. References
 
 - CWE-352: https://cwe.mitre.org/data/definitions/352.html
+- CWE-862: https://cwe.mitre.org/data/definitions/862.html
 - CVSS calculator: https://www.first.org/cvss/calculator/3.1
 - Plugin repository: https://github.com/nliautaud/pico-content-editor
 
