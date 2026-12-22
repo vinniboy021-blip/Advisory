@@ -1,11 +1,17 @@
 # Security Advisory: Stored SSRF via Untrusted ContentToolsUrl in PicoContentEditor
 
 > **Identifier:** Pending CVE assignment
-> **Publication Date:** 26/10/2026
-> **Last Updated:** 27/10/2026
-> **Severity:** High
-> **CVSS:** 7.5 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N`
+> 
+> **Publication Date:** Nov 25, 2026
+> 
+> **Last Updated:** Nov 27, 2026
+> 
+> **Severity:** Medium
+> 
+> **CVSS:** 5.3 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N`
+> 
 > **CWE:** CWE-918: Server-Side Request Forgery (SSRF)
+> 
 > **Status:** Unpatched — no vendor fix identified in the evaluated revision
 
 ---
