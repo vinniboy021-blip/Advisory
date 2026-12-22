@@ -1,10 +1,15 @@
 # Security Advisory: Cross-Site Request Forgery (CSRF) in PicoContentEditor Save/Upload Endpoints
 
 > **Identifier:** CVE-2026-122144
+> 
 > **Publication Date:** Nov 04, 2026
+> 
 > **Last Updated:** Nov 05, 2026
+> 
 > **Severity:** Medium
+> 
 > **CVSS:** 4.3 · `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N`
+> 
 > **CWE:**
 > 
 > - CWE-352 	Cross-Site Request Forgery (CSRF)
