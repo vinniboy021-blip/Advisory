@@ -1,11 +1,21 @@
 # Security Advisory: Unrestricted File Upload leading to Remote Code Execution in PicoContentEditor
 
-> **Identifier:** Pending CVE assignment
-> **Publication Date:** 11/10/2026
-> **Last Updated:** 23/10/2026
-> **Severity:** Critical
-> **CVSS:** 9.8 · `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H`
-> **CWE:** CWE-306: Missing Authentication for Critical Function (primary); CWE-434: Unrestricted Upload of File with Dangerous Type (contributing)
+> **Identifier:** CVE-2026-136448
+> 
+> **Publication Date:** Nov 25, 2026
+> 
+> **Last Updated:** Nov 30, 2026
+> 
+> **Severity:** High
+> 
+> **CVSS:** 7.3 · `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L`
+> 
+> **CWE:**
+> 
+> - CWE-284: Improper Access Control
+>   
+> - CWE-434: Unrestricted Upload of File with Dangerous Type
+>
 > **Status:** Unpatched
 
 ---
@@ -314,7 +324,7 @@ find images/ -iname "*.php"
 
 ## 16. References
 
-- CWE-306: https://cwe.mitre.org/data/definitions/306.html
+- CWE-284: https://cwe.mitre.org/data/definitions/284.html
 - CWE-434: https://cwe.mitre.org/data/definitions/434.html
 - CVSS calculator: https://www.first.org/cvss/calculator/3.1
 - Plugin repository: https://github.com/nliautaud/pico-content-editor
