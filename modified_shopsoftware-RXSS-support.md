@@ -1,11 +1,17 @@
 # Security Advisory: Reflected Cross-Site Scripting in admin/support.php
 
-> **Identifier:** Pending CVE assignment
-> **Publication Date:** 16/11/2026
-> **Last Updated:** 16/11/2026
+> **Identifier:** CVE-2026-133247
+> 
+> **Publication Date:** Nov 19, 2026
+> 
+> **Last Updated:** Dec 04, 2026
+> 
 > **Severity:** Medium
-> **CVSS:** 4.8 — `CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N`
+> 
+> **CVSS:** 6.1 — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N`
+> 
 > **CWE:** CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') — Reflected
+> 
 > **Status:** Unpatched
 
 ---
